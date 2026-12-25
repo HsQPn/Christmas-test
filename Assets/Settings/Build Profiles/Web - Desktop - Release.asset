@@ -918,7 +918,7 @@ BuildProfilePlayerSettings:
   webGLTemplate: APPLICATION:Default
   webGLAnalyzeBuildSize: 0
   webGLUseEmbeddedResources: 0
-  webGLCompressionFormat: 0
+  webGLCompressionFormat: 2
   webGLWasmArithmeticExceptions: 0
   webGLLinkerTarget: 1
   webGLThreadsSupport: 0
@@ -1041,7 +1041,8 @@ BuildProfilePlayerSettings:
   enableDirectStorage: 0
   cloudProjectId: 8980e7d8-e692-47bf-9757-62f0cd61335f
   framebufferDepthMemorylessMode: 0
-  qualitySettingsNames: []
+  qualitySettingsNames:
+  - Mobile
   projectName: Christmas
   organizationId: pinjafu14
   cloudEnabled: 0
